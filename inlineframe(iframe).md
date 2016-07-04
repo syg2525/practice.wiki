@@ -7,12 +7,11 @@
 
 例.
 
-^<html>
-<body>
-<iframe src="http://hogehoge.com/page/childpage" width="200" height="200" frameborder="yes" scrolling="yes">
-</iframe>
-</body>
-</html>^
+`<html>`
+`<body>`
+`<iframe src="http://hogehoge.com/page/childpage" width="200" height="200" frameborder="yes" scrolling="yes">`</iframe>``
+`</body>`
+`</html>`
 
 
 
