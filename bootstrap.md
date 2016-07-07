@@ -4,4 +4,5 @@ CSSのフレームワーク！
 ウェブデザインが簡単になるよ！
 
 ###お勧めサイト
-ttp://techacademy.jp/magazine/6270　(techacademymagazine)
+テックアカデミー　Webデザインの知識がなくてもOK！Bootstrapの使い方【入門者向け】
+ttp://techacademy.jp/magazine/6270
